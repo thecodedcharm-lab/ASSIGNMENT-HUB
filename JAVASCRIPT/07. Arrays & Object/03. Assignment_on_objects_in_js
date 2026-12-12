@@ -1,0 +1,1098 @@
+// 03. Assignment_on_objects_in_js.md
+
+// ======================================================
+// SECTION 1: WHAT IS AN OBJECT?
+// ======================================================
+
+// Q1. Create a book object with title, author and pages.
+
+let book = {
+    title: "Atomic Habits",
+    author: "James Clear",
+    pages: 320
+};
+
+
+// Q2. Create an object with string, number and boolean.
+
+let details = {
+    name: "Rahul",
+    age: 20,
+    isStudent: true
+};
+
+
+// Q3. Create an object with string, number, boolean, array and nested object.
+
+let person = {
+    name: "Rahul",
+    age: 20,
+    isStudent: true,
+    hobbies: ["Reading", "Coding"],
+    address: {
+        city: "Delhi",
+        pincode: 110001
+    }
+};
+
+
+// Q4. Create an object with all six types of values.
+
+let employee = {
+    name: "Aman",
+    age: 25,
+    isActive: true,
+    skills: ["HTML", "CSS", "JS"],
+    address: {
+        city: "Mumbai"
+    },
+    greet: function() {
+        return "Hello!";
+    }
+};
+
+
+// Q5. Create a student object with a greeting method.
+
+let student = {
+    name: "Rahul",
+
+    greet: function() {
+        return "Hello, " + this.name;
+    }
+};
+
+console.log(student.greet());
+
+
+// ======================================================
+// SECTION 2: WHY DO WE NEED OBJECTS?
+// ======================================================
+
+// Q1. Convert three variables into one object.
+
+let personDetails = {
+    name: "Rahul",
+    age: 20,
+    city: "Delhi"
+};
+
+
+// Q2. Create a product object.
+
+let product = {
+    name: "Laptop",
+    price: 50000,
+    available: true
+};
+
+
+// Q3. Why are objects better than separate variables?
+
+// Objects group related data together in one place.
+// They make code organized and easier to manage.
+
+
+// Q4. Create student and book objects.
+
+let studentInfo = {
+    name: "Priya",
+    age: 19,
+    marks: 85
+};
+
+let bookInfo = {
+    title: "Harry Potter",
+    author: "J.K. Rowling",
+    pages: 400
+};
+
+
+// Q5. Convert five car variables into one object.
+
+let car = {
+    brand: "Toyota",
+    model: "Fortuner",
+    color: "Black",
+    year: 2024,
+    price: 3500000
+};
+
+
+// ======================================================
+// SECTION 3: CREATING OBJECTS
+// ======================================================
+
+// Q1. Create a student using object literal syntax.
+
+let student1 = {
+    name: "Aman",
+    age: 20,
+    marks: 90
+};
+
+
+// Q2. Create an empty object using new Object().
+
+let student2 = new Object();
+
+student2.name = "Priya";
+student2.age = 19;
+student2.marks = 85;
+
+
+// Q3. Create a Car constructor function.
+
+function Car(brand, model) {
+    this.brand = brand;
+    this.model = model;
+}
+
+let car1 = new Car("Toyota", "Fortuner");
+let car2 = new Car("Honda", "City");
+
+
+// Q4. Create employee data using both methods.
+
+// Object Literal
+let emp1 = {
+    name: "Ravi",
+    salary: 30000
+};
+
+// Constructor Function
+function Employee(name, salary) {
+    this.name = name;
+    this.salary = salary;
+}
+
+let emp2 = new Employee("Ravi", 30000);
+
+
+// Q5. Create three students using a constructor and store in an array.
+
+function Student(name, marks) {
+    this.name = name;
+    this.marks = marks;
+}
+
+let students = [
+    new Student("Aman", 80),
+    new Student("Priya", 90),
+    new Student("Ravi", 75)
+];
+
+console.log(students);
+
+
+// ======================================================
+// SECTION 4: ACCESSING OBJECT PROPERTIES
+// ======================================================
+
+// Q1. Access name and age using dot notation.
+
+let student3 = {
+    name: "Rahul",
+    age: 20
+};
+
+console.log(student3.name);
+console.log(student3.age);
+
+
+// Q2. Access a property containing a space.
+
+let user = {
+    "full name": "Rahul Sharma"
+};
+
+console.log(user["full name"]);
+
+
+// Q3. Access a property using a variable.
+
+let key = "name";
+
+let person1 = {
+    name: "Priya"
+};
+
+console.log(person1[key]);
+
+
+// Q4. Access five properties using dot and bracket notation.
+
+let mobile = {
+    brand: "Samsung",
+    model: "S24",
+    color: "Black",
+    price: 70000,
+    available: true
+};
+
+// Dot Notation
+console.log(mobile.brand);
+console.log(mobile.model);
+console.log(mobile.color);
+console.log(mobile.price);
+console.log(mobile.available);
+
+// Bracket Notation
+console.log(mobile["brand"]);
+console.log(mobile["model"]);
+console.log(mobile["color"]);
+console.log(mobile["price"]);
+console.log(mobile["available"]);
+
+
+// Q5. Correct and incorrect ways of accessing a variable key.
+
+let property = "name";
+
+let user1 = {
+    name: "Aman"
+};
+
+// Correct
+console.log(user1[property]);
+
+// Incorrect: Looks for a property named "property".
+console.log(user1.property);
+
+
+// ======================================================
+// SECTION 5: ADDING NEW PROPERTIES
+// ======================================================
+
+// Q1. Add a third property to an object.
+
+let book1 = {
+    title: "Atomic Habits",
+    author: "James Clear"
+};
+
+book1.pages = 320;
+
+
+// Q2. Add a property containing a space.
+
+let person2 = {
+    name: "Rahul"
+};
+
+person2["full address"] = "Delhi";
+
+
+// Q3. Add four properties to an empty object.
+
+let laptop = {};
+
+laptop.brand = "HP";
+laptop.price = 50000;
+laptop.color = "Silver";
+laptop.available = true;
+
+
+// Q4. Add normal and spaced properties.
+
+let student4 = {
+    name: "Priya"
+};
+
+student4.age = 19;
+student4["favorite subject"] = "JavaScript";
+
+
+// Q5. Add properties using both notations.
+
+let car3 = {};
+
+car3.brand = "BMW";
+car3.model = "X5";
+car3["manufacturing year"] = 2024;
+car3["fuel type"] = "Petrol";
+
+
+// ======================================================
+// SECTION 6: UPDATING PROPERTY VALUES
+// ======================================================
+
+// Q1. Update the age of a student.
+
+let student5 = {
+    name: "Rahul",
+    age: 18
+};
+
+student5.age = 20;
+
+console.log(student5);
+
+
+// Q2. Update properties using both notations.
+
+let user2 = {
+    name: "Aman",
+    age: 20
+};
+
+user2.name = "Ravi";
+user2["age"] = 22;
+
+
+// Q3. Print object before and after updating.
+
+let product1 = {
+    name: "Phone",
+    price: 20000
+};
+
+console.log(product1);
+
+product1.name = "Laptop";
+product1.price = 50000;
+
+console.log(product1);
+
+
+// Q4. Change a number into a string.
+
+let data = {
+    age: 20
+};
+
+data.age = "Twenty";
+
+console.log(data);
+
+
+// Q5. Update properties using new values.
+
+let student6 = {
+    name: "Aman",
+    age: 20
+};
+
+let newName = "Rahul";
+let newAge = 21;
+
+student6.name = newName;
+student6.age = newAge;
+
+console.log(student6);
+
+
+// ======================================================
+// SECTION 7: DELETING PROPERTIES
+// ======================================================
+
+// Q1. Delete a property from a student object.
+
+let student7 = {
+    name: "Priya",
+    age: 19,
+    marks: 90
+};
+
+delete student7.marks;
+
+console.log(student7);
+
+
+// Q2. Delete a property that does not exist.
+
+let user3 = {
+    name: "Aman"
+};
+
+delete user3.age;
+
+console.log(user3);
+
+
+// Q3. Delete two properties from an object.
+
+let car4 = {
+    brand: "BMW",
+    model: "X5",
+    color: "Black",
+    year: 2024
+};
+
+delete car4.color;
+delete car4.year;
+
+console.log(car4);
+
+
+// Q4. Delete a property only if it exists.
+
+let person3 = {
+    name: "Rahul",
+    age: 20
+};
+
+if ("age" in person3) {
+    delete person3.age;
+}
+
+console.log(person3);
+
+
+// Q5. Access a deleted property.
+
+// After deleting a property, accessing it returns undefined.
+
+let book2 = {
+    title: "Harry Potter",
+    pages: 400
+};
+
+delete book2.pages;
+
+console.log(book2.pages); // undefined
+
+
+// ======================================================
+// SECTION 8: OBJECTS CAN STORE ANYTHING
+// ======================================================
+
+// Q1. Object containing an array.
+
+let student8 = {
+    name: "Aman",
+    subjects: ["Maths", "English", "Science"]
+};
+
+
+// Q2. Object containing another object.
+
+let person4 = {
+    name: "Rahul",
+    address: {
+        city: "Delhi",
+        country: "India"
+    }
+};
+
+
+// Q3. Product with colors and manufacturer.
+
+let product2 = {
+    name: "Shoes",
+    colors: ["Black", "White", "Blue"],
+    manufacturer: {
+        name: "Nike",
+        country: "USA"
+    }
+};
+
+
+// Q4. Method using other properties of the same object.
+
+let student9 = {
+    name: "Priya",
+    marks: 90,
+
+    getDetails: function() {
+        return this.name + " scored " + this.marks;
+    }
+};
+
+console.log(student9.getDetails());
+
+
+// Q5. Object with different types of values.
+
+let user4 = {
+    name: "Aman",
+    age: 20,
+    hobbies: ["Coding", "Music"],
+    address: {
+        city: "Delhi"
+    },
+
+    greet: function() {
+        return "Hello " + this.name;
+    }
+};
+
+console.log(user4.name);
+console.log(user4.age);
+console.log(user4.hobbies);
+console.log(user4.address.city);
+console.log(user4.greet());
+
+
+// ======================================================
+// SECTION 9: METHODS & THE THIS KEYWORD
+// ======================================================
+
+// Q1. Create a method that prints a message.
+
+let person5 = {
+    greet: function() {
+        console.log("Hello World!");
+    }
+};
+
+person5.greet();
+
+
+// Q2. Use this to access the object's name.
+
+let person6 = {
+    name: "Rahul",
+
+    greet: function() {
+        console.log("Hello " + this.name);
+    }
+};
+
+person6.greet();
+
+
+// Q3. Return student name and marks using this.
+
+let student10 = {
+    name: "Priya",
+    marks: 85,
+
+    getDetails: function() {
+        return this.name + " - " + this.marks;
+    }
+};
+
+console.log(student10.getDetails());
+
+
+// Q4. Check whether a student has passed.
+
+let student11 = {
+    name: "Aman",
+    marks: 75,
+
+    hasPassed: function() {
+        return this.marks >= 40;
+    }
+};
+
+console.log(student11.hasPassed());
+
+
+// Q5. Create two methods using this.
+
+let person7 = {
+    firstName: "Rahul",
+    lastName: "Sharma",
+    age: 20,
+
+    fullName: function() {
+        return this.firstName + " " + this.lastName;
+    },
+
+    isAdult: function() {
+        return this.age >= 18;
+    }
+};
+
+console.log(person7.fullName());
+console.log(person7.isAdult());
+
+
+// ======================================================
+// SECTION 10: LOOPING THROUGH AN OBJECT
+// ======================================================
+
+// Q1. Print all keys using for...in.
+
+let student12 = {
+    name: "Aman",
+    age: 20,
+    marks: 85
+};
+
+for (let key in student12) {
+    console.log(key);
+}
+
+
+// Q2. Print all values using for...in.
+
+for (let key in student12) {
+    console.log(student12[key]);
+}
+
+
+// Q3. Print both keys and values.
+
+for (let key in student12) {
+    console.log(key + ": " + student12[key]);
+}
+
+
+// Q4. Count total properties.
+
+let count = 0;
+
+for (let key in student12) {
+    count++;
+}
+
+console.log(count);
+
+
+// Q5. Print only number values.
+
+let details1 = {
+    name: "Rahul",
+    age: 20,
+    marks: 85,
+    city: "Delhi"
+};
+
+for (let key in details1) {
+    if (typeof details1[key] === "number") {
+        console.log(details1[key]);
+    }
+}
+
+
+// ======================================================
+// SECTION 11: NESTED OBJECTS
+// ======================================================
+
+// Q1. Student with nested address object.
+
+let student13 = {
+    name: "Priya",
+    address: {
+        city: "Mumbai",
+        pincode: 400001
+    }
+};
+
+
+// Q2. Access city from nested object.
+
+console.log(student13.address.city);
+
+
+// Q3. Company with address and employees.
+
+let company = {
+    name: "Google",
+
+    address: {
+        city: "California",
+        country: "USA"
+    },
+
+    employees: ["Aman", "Rahul", "Priya"]
+};
+
+
+// Q4. Loop through a nested object.
+
+for (let key in company.address) {
+    console.log(key + ": " + company.address[key]);
+}
+
+
+// Q5. Access an innermost value.
+
+let data1 = {
+    school: {
+        classroom: {
+            student: {
+                name: "Aman"
+            }
+        }
+    }
+};
+
+console.log(data1.school.classroom.student.name);
+
+
+// ======================================================
+// SECTION 12: ARRAY OF OBJECTS
+// ======================================================
+
+// Q1. Create three students and print the first student's name.
+
+let students1 = [
+    { name: "Aman", marks: 80 },
+    { name: "Priya", marks: 90 },
+    { name: "Rahul", marks: 75 }
+];
+
+console.log(students1[0].name);
+
+
+// Q2. Print name and marks of every student.
+
+for (let student of students1) {
+    console.log(student.name, student.marks);
+}
+
+
+// Q3. Create products and print their names.
+
+let products = [
+    { name: "Laptop", price: 50000 },
+    { name: "Phone", price: 20000 },
+    { name: "Tablet", price: 30000 }
+];
+
+for (let product of products) {
+    console.log(product.name);
+}
+
+
+// Q4. Find the student with highest marks.
+
+let topper = students1[0];
+
+for (let student of students1) {
+    if (student.marks > topper.marks) {
+        topper = student;
+    }
+}
+
+console.log(topper);
+
+
+// Q5. Calculate average marks of five students.
+
+let students2 = [
+    { name: "A", marks: 80 },
+    { name: "B", marks: 90 },
+    { name: "C", marks: 70 },
+    { name: "D", marks: 85 },
+    { name: "E", marks: 75 }
+];
+
+let total = 0;
+
+for (let student of students2) {
+    total += student.marks;
+}
+
+let average = total / students2.length;
+
+console.log(average);
+
+
+// ======================================================
+// SECTION 13: OBJECTS VS ARRAYS
+// ======================================================
+
+// Q1. Example where an object is the correct choice.
+
+// An object is useful for storing details of one student.
+
+let student14 = {
+    name: "Aman",
+    age: 20,
+    marks: 85
+};
+
+
+// Q2. Example where an array is the correct choice.
+
+// An array is useful for storing a list of students.
+
+let names = ["Aman", "Priya", "Rahul"];
+
+
+// Q3. One book object and an array of three books.
+
+let singleBook = {
+    title: "Atomic Habits",
+    author: "James Clear"
+};
+
+let books = [
+    { title: "Book 1", author: "Author 1" },
+    { title: "Book 2", author: "Author 2" },
+    { title: "Book 3", author: "Author 3" }
+];
+
+
+// Q4. Main difference between objects and arrays.
+
+// Objects store data using named keys.
+// Arrays store ordered data using numerical indexes.
+
+
+// Q5. Employees vs details of one employee.
+
+// Use an array for a list of employees.
+// Use an object for the details of one employee.
+
+let employee1 = {
+    name: "Rahul",
+    salary: 30000
+};
+
+let employees = [
+    { name: "Rahul", salary: 30000 },
+    { name: "Aman", salary: 40000 }
+];
+
+
+// ======================================================
+// SECTION 14: CHECKING PROPERTIES & GETTING KEYS / VALUES
+// ======================================================
+
+// Q1. Check if age exists using in operator.
+
+let person8 = {
+    name: "Rahul",
+    age: 20
+};
+
+console.log("age" in person8);
+
+
+// Q2. Print all keys using Object.keys().
+
+let user5 = {
+    name: "Aman",
+    age: 20,
+    city: "Delhi"
+};
+
+console.log(Object.keys(user5));
+
+
+// Q3. Use Object.values() and Object.entries().
+
+console.log(Object.values(user5));
+console.log(Object.entries(user5));
+
+
+// Q4. Print value only if property exists.
+
+if ("age" in user5) {
+    console.log(user5.age);
+} else {
+    console.log("Not found");
+}
+
+
+// Q5. Count properties using Object.keys().
+
+let totalProperties = Object.keys(user5).length;
+
+console.log(totalProperties);
+
+
+// ======================================================
+// SECTION 15: COMPLETE EXAMPLE
+// ======================================================
+
+// Q1. Student object with scores and total method.
+
+let student15 = {
+    name: "Priya",
+    scores: [80, 90, 70],
+
+    getTotal: function() {
+        return this.scores[0] + this.scores[1] + this.scores[2];
+    }
+};
+
+console.log(student15.getTotal());
+
+
+// Q2. Calculate average for any number of scores.
+
+let student16 = {
+    name: "Rahul",
+    scores: [80, 90, 70, 85],
+
+    getAverage: function() {
+        let total = 0;
+
+        for (let score of this.scores) {
+            total += score;
+        }
+
+        return total / this.scores.length;
+    }
+};
+
+console.log(student16.getAverage());
+
+
+// Q3. Return both total and average.
+
+let student17 = {
+    scores: [80, 90, 70],
+
+    getResult: function() {
+        let total = 0;
+
+        for (let score of this.scores) {
+            total += score;
+        }
+
+        let average = total / this.scores.length;
+
+        return {
+            total: total,
+            average: average
+        };
+    }
+};
+
+console.log(student17.getResult());
+
+
+// Q4. Find highest score using this.
+
+let student18 = {
+    scores: [80, 95, 70, 85],
+
+    getHighest: function() {
+        return Math.max(...this.scores);
+    }
+};
+
+console.log(student18.getHighest());
+
+
+// Q5. Calculate average and grade.
+
+let student19 = {
+    name: "Aman",
+    scores: [80, 90, 70],
+
+    getAverage: function() {
+        let total = 0;
+
+        for (let score of this.scores) {
+            total += score;
+        }
+
+        return total / this.scores.length;
+    },
+
+    getGrade: function() {
+        let average = this.getAverage();
+
+        if (average >= 80) {
+            return "A";
+        } else if (average >= 60) {
+            return "B";
+        } else {
+            return "C";
+        }
+    }
+};
+
+console.log(student19.getAverage());
+console.log(student19.getGrade());
+
+
+// ======================================================
+// SECTION 16: COMMON MISTAKES
+// ======================================================
+
+// Q1. Wrong and correct ways of accessing a variable key.
+
+let property1 = "name";
+
+let person9 = {
+    name: "Rahul"
+};
+
+// Wrong
+console.log(person9.property1);
+
+// Correct
+console.log(person9[property1]);
+
+
+// Q2. Access a property containing a space.
+
+let user6 = {
+    "full name": "Priya Sharma"
+};
+
+console.log(user6["full name"]);
+
+
+// Q3. Why should we not depend on property order?
+
+// Objects are designed for key-based access, not fixed positions.
+// Access properties using their keys instead of assuming their order.
+
+let example = {
+    name: "Aman",
+    age: 20
+};
+
+console.log(example.name);
+
+
+// Q4. Incorrect and correct use of this.
+
+let person10 = {
+    name: "Rahul",
+
+    greet: function() {
+
+        // Wrong
+        // console.log(this.person10.name);
+
+        // Correct
+        console.log(this.name);
+    }
+};
+
+person10.greet();
+
+
+// Q5. Three common mistakes and their corrections.
+
+let student20 = {
+    name: "Aman",
+    age: 20,
+    marks: 90
+};
+
+// Mistake 1: Incorrect variable key access.
+
+// Wrong
+// console.log(student20.key);
+
+// Correct
+let key1 = "name";
+console.log(student20[key1]);
+
+
+// Mistake 2: Incorrect access of a key with spaces.
+
+// Wrong
+// console.log(student20.full name);
+
+// Correct
+student20["full name"] = "Aman Sharma";
+console.log(student20["full name"]);
+
+
+// Mistake 3: Incorrect method call.
+
+// Wrong
+// console.log(student20.greet);
+
+// Correct
+student20.greet = function() {
+    return "Hello " + this.name;
+};
+
+console.log(student20.greet());
+
+
