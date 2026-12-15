@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignments 1-60</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #fff8f5;
+            color: #403642;
+            margin: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #805b78;
+        }
+
+        .assignment {
+            background: white;
+            border: 1px solid #eadce8;
+            border-radius: 12px;
+            padding: 18px;
+            margin: 18px auto;
+            max-width: 700px;
+        }
+
+        .box {
+            background: #f4eaf2;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            display: inline-block;
+        }
+
+        button {
+            background: #d9b8d0;
+            border: 0;
+            border-radius: 7px;
+            padding: 9px 13px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        input, textarea {
+            padding: 9px;
+            border: 1px solid #cdb9ca;
+            border-radius: 6px;
+            margin: 5px;
+        }
+
+        textarea {
+            display: block;
+            min-width: 230px;
+            min-height: 55px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .note {
+            display: inline-block;
+            background: #fff1c9;
+            padding: 15px;
+            margin: 8px;
+            border-radius: 8px;
+        }
+
+        .dark-mode {
+            background: #282333;
+            color: white;
+        }
+
+        .high-contrast {
+            background: black;
+            color: yellow;
+        }
+
+        .reading-mode {
+            background: #fff4d9;
+            font-size: 21px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>JavaScript Assignments 1–60</h1>
+
+<section class="assignment">
+    <h2>Assignment 1 — Change Text on Click</h2>
+    <p id="q1Text">Hello There!</p>
+    <button id="q1Btn">Click Me</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 2 — Change Style on Click</h2>
+    <h3 id="q2Text">Change my style</h3>
+    <button id="q2Btn">Change Style</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 3 — Toggle Text and Color</h2>
+    <div id="q3Box" class="box">Hello There!</div>
+    <button id="q3Btn">Toggle</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 4 — Live Character Counter</h2>
+    <input id="q4Input" placeholder="Type something...">
+    <p>Characters: <span id="q4Count">0</span></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 5 — Form Submission Message</h2>
+    <form id="q5Form">
+        <input id="q5Name" placeholder="Your name">
+        <button>Submit</button>
+    </form>
+    <p id="q5Message"></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 6 — Keyboard Color Changer</h2>
+    <div id="q6Box" class="box">Press Space</div>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 7 — Counter App</h2>
+    <h3 id="q7Count">0</h3>
+    <button id="q7Plus">Increase</button>
+    <button id="q7Minus">Decrease</button>
+    <button id="q7Reset">Reset</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 8 — Light / Dark Mode Toggle</h2>
+    <button id="q8Btn">Dark Mode</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 9 — Random Quote Generator</h2>
+    <p id="q9Quote">Click for a quote.</p>
+    <button id="q9Btn">New Quote</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 10 — Mini Todo List</h2>
+    <input id="q10Input" placeholder="New task">
+    <button id="q10Add">Add Task</button>
+    <ul id="q10List"></ul>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 11 — Change Text on Click</h2>
+    <p id="q11Text">Click the button</p>
+    <button id="q11Btn">Click Me</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 12 — Update Heading Text</h2>
+    <h3 id="q12Text">Old Title</h3>
+    <button id="q12Btn">Update</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 13 — Insert Text into Empty Div</h2>
+    <div id="q13Text" class="box"></div>
+    <button id="q13Btn">Load Content</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 14 — Copy Text Between Paragraphs</h2>
+    <p id="q14First">First paragraph</p>
+    <p id="q14Second">This is the second paragraph.</p>
+    <button id="q14Btn">Copy Text</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 15 — Change Status Message</h2>
+    <p id="q15Text">Waiting...</p>
+    <button id="q15Btn">Complete</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 16 — Change Multiple Styles</h2>
+    <h3 id="q16Text">Style me</h3>
+    <button id="q16Btn">Change Style</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 17 — Update Box Border and Padding</h2>
+    <div id="q17Box" class="box">My Box</div>
+    <button id="q17Btn">Update Box</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 18 — Change Font and Text Color</h2>
+    <p id="q18Text">Change my font</p>
+    <button id="q18Btn">Change Font</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 19 — Add Shadow and Background</h2>
+    <div id="q19Card" class="box">My Card</div>
+    <button id="q19Btn">Add Style</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 20 — Change Body Background</h2>
+    <button id="q20Btn">Make Background Pink</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 21 — Toggle Text and Background</h2>
+    <div id="q21Box" class="box">Locked</div>
+    <button id="q21Btn">Toggle</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 22 — Toggle Button Text and Color</h2>
+    <button id="q22Btn">Show</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 23 — Toggle Success and Error Message</h2>
+    <p id="q23Message" class="box">Success!</p>
+    <button id="q23Btn">Toggle Message</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 24 — Online / Offline Indicator</h2>
+    <p id="q24Status">● Offline</p>
+    <button id="q24Btn">Change Status</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 25 — Toggle Text Color and Background</h2>
+    <p id="q25Text" class="box">Toggle my colors</p>
+    <button id="q25Btn">Toggle Colors</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 26 — Live Character Counter</h2>
+    <input id="q26Input" placeholder="Type something...">
+    <p>Characters: <span id="q26Count">0</span></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 27 — Characters Remaining Counter</h2>
+    <textarea id="q27Input" maxlength="80" placeholder="Write something"></textarea>
+    <p id="q27Count">Characters remaining: 80</p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 28 — Input Border Color on Length</h2>
+    <input id="q28Input" maxlength="40" placeholder="Type 25 characters">
+    <p>Characters: <span id="q28Count">0</span></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 29 — Password Length Indicator</h2>
+    <input id="q29Input" type="password" placeholder="Enter password">
+    <p>Password length: <span id="q29Count">0</span></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 30 — Search Box Character Count</h2>
+    <input id="q30Input" placeholder="Search...">
+    <p>Characters: <span id="q30Count">0</span></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 31 — Form Thank You Message</h2>
+    <form id="q31Form">
+        <input id="q31Name" placeholder="Your name">
+        <button>Submit</button>
+    </form>
+    <p id="q31Message"></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 32 — Form with Email and Message</h2>
+    <form id="q32Form">
+        <input id="q32Email" type="email" placeholder="Email">
+        <textarea id="q32Text" placeholder="Message"></textarea>
+        <button>Submit</button>
+    </form>
+    <p id="q32Message"></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 33 — Feedback Form Replacement</h2>
+    <form id="q33Form">
+        <input placeholder="Your feedback">
+        <button>Send Feedback</button>
+    </form>
+    <p id="q33Message"></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 34 — Age Eligibility Check</h2>
+    <form id="q34Form">
+        <input id="q34Age" type="number" placeholder="Enter age">
+        <button>Check</button>
+    </form>
+    <p id="q34Message"></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 35 — Add Comment to List</h2>
+    <form id="q35Form">
+        <textarea id="q35Input" placeholder="Write a comment"></textarea>
+        <button>Add Comment</button>
+    </form>
+    <ul id="q35List"></ul>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 36 — Space Key Random Color</h2>
+    <div id="q36Box" class="box">Press Space</div>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 37 — Enter Key Text Change</h2>
+    <div id="q37Box" class="box">Press Enter</div>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 38 — Arrow Key Move Box</h2>
+    <div id="q38Box" class="box">Move me with Arrow Right</div>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 39 — Escape Key Exit Mode</h2>
+    <p id="q39Text">Press Escape</p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 40 — Number Key Random Color</h2>
+    <div id="q40Box" class="box">Press any number key</div>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 41 — Basic Counter App</h2>
+    <h3 id="q41Count">0</h3>
+    <button id="q41Plus">Increase</button>
+    <button id="q41Minus">Decrease</button>
+    <button id="q41Reset">Reset</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 42 — Step Counter (+10 / -10)</h2>
+    <h3 id="q42Count">0</h3>
+    <button id="q42Plus">+10</button>
+    <button id="q42Minus">-10</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 43 — Points Counter</h2>
+    <h3 id="q43Count">0</h3>
+    <button id="q43Btn">Add Point</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 44 — Two Team Score Board</h2>
+    <p>Team A: <span id="q44A">0</span></p>
+    <p>Team B: <span id="q44B">0</span></p>
+    <button id="q44AddA">Team A +1</button>
+    <button id="q44AddB">Team B +1</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 45 — Countdown Timer</h2>
+    <h3 id="q45Count">15</h3>
+    <button id="q45Btn">Decrease</button>
+    <p id="q45Message"></p>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 46 — Cycle Background Colors</h2>
+    <button id="q46Btn">Next: Mint</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 47 — Reading Mode Toggle</h2>
+    <button id="q47Btn">Reading Mode</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 48 — High Contrast Toggle</h2>
+    <button id="q48Btn">High Contrast View</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 49 — Focus Mode Button</h2>
+    <h2 id="q49Heading">Focus on this heading</h2>
+    <button id="q49Btn">Focus Mode</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 50 — Warm / Cool Theme Toggle</h2>
+    <button id="q50Btn">Cool Theme</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 51 — Random Quote Display</h2>
+    <p id="q51Quote">Click for a quote.</p>
+    <button id="q51Btn">New Quote</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 52 — Random Color from Array</h2>
+    <div id="q52Box" class="box">Random color</div>
+    <button id="q52Btn">Change Color</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 53 — Random City Generator</h2>
+    <p id="q53Text">Your next destination: ?</p>
+    <button id="q53Btn">Choose City</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 54 — Random Animal Generator</h2>
+    <p id="q54Text">Your animal: ?</p>
+    <button id="q54Btn">Choose Animal</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 55 — Quote with Author</h2>
+    <p id="q55Quote">Quote will appear here.</p>
+    <p id="q55Author"></p>
+    <button id="q55Btn">New Quote</button>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 56 — Simple Todo List</h2>
+    <input id="q56Input" placeholder="New task">
+    <button id="q56Add">Add Task</button>
+    <ul id="q56List"></ul>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 57 — Shopping List with Remove</h2>
+    <input id="q57Input" placeholder="Shopping item">
+    <button id="q57Add">Add Item</button>
+    <ul id="q57List"></ul>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 58 — Goals List</h2>
+    <input id="q58Input" placeholder="New goal">
+    <button id="q58Add">Add Goal</button>
+    <ul id="q58List"></ul>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 59 — Notes List with Boxes</h2>
+    <input id="q59Input" placeholder="Write a note">
+    <button id="q59Add">Add Note</button>
+    <div id="q59List"></div>
+</section>
+
+<section class="assignment">
+    <h2>Assignment 60 — Task List with Complete Button</h2>
+    <input id="q60Input" placeholder="New task">
+    <button id="q60Add">Add Task</button>
+    <ul id="q60List"></ul>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
