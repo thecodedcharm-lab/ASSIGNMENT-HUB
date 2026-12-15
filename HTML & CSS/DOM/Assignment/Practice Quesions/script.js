@@ -1,3 +1,5 @@
+// ASSIGNMENTS 1–10
+
 // 1. Change Text on Click
 
 document.getElementById("q1Btn").addEventListener("click", function () {
