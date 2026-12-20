@@ -1,5 +1,3 @@
-# Python Practice: Lambda Functions, map(), filter(), sorted() and join()
-
 # ======================================================
 # Section A: Lambda Functions
 # ======================================================
